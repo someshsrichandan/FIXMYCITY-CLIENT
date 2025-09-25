@@ -1,0 +1,44 @@
+{
+  "points": 124,
+  "rank": 4,
+  "city": "Chicago",
+  "leaderboard": [
+    { "rank": 1, "name": "Sarah Johnson", "points": 145, "city": "New York" },
+    { "rank": 2, "name": "Mike Chen", "points": 132, "city": "San Francisco" },
+    { "rank": 3, "name": "Emily Davis", "points": 128, "city": "Los Angeles" },
+    {
+      "rank": 4,
+      "name": "You",
+      "points": 124,
+      "city": "Chicago",
+      "isCurrentUser": true
+    },
+    { "rank": 5, "name": "Alex Wilson", "points": 98, "city": "Boston" }
+  ],
+  "achievements": [
+    {
+      "icon": "star",
+      "title": "First Report",
+      "description": "Submitted your first issue report",
+      "earned": true
+    },
+    {
+      "icon": "trophy",
+      "title": "Problem Solver",
+      "description": "Reported 10+ issues",
+      "earned": true
+    },
+    {
+      "icon": "medal",
+      "title": "Community Hero",
+      "description": "Top 10 contributor this month",
+      "earned": false
+    },
+    {
+      "icon": "gift",
+      "title": "City Champion",
+      "description": "Helped resolve 25+ issues",
+      "earned": false
+    }
+  ]
+}

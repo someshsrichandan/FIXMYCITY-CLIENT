@@ -1,0 +1,11 @@
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "phone": "+1 (555) 123-4567",
+  "city": "Chicago",
+  "points": 124,
+  "stats": {
+    "issuesReported": 12,
+    "issuesResolved": 8
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "type": "resolved",
+    "title": "Issue Resolved!",
+    "message": "Your reported pothole on Main Street has been fixed.",
+    "time": "2 hours ago",
+    "read": false
+  },
+  {
+    "id": 2,
+    "type": "update",
+    "title": "Issue Update",
+    "message": "Work in progress on the streetlight repair at Oak Avenue.",
+    "time": "1 day ago",
+    "read": false
+  },
+  {
+    "id": 3,
+    "type": "new",
+    "title": "New Issue Nearby",
+    "message": "A new garbage collection issue was reported near your location.",
+    "time": "2 days ago",
+    "read": false
+  }
+]
